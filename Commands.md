@@ -19,7 +19,7 @@
 | Set Home (Default) | `/sethome` | `lcb.command.modules.home.set` |
 | Set Home (Multiple) | `/sethome <name>` | `lcb.command.modules.home.set.multiple.(amount)` or `lcb.command.modules.home.set.multiple.unlimited` |
 | Delete Home | `/delhome <name>` | `lcb.command.modules.home.delete` |
-| Teleport Home | `/home <name>` | `lcb.command.modules.home.teleport` |
+| Teleport Home | `/home` or `/home <name>` | `lcb.command.modules.home.teleport` |
 | List Homes | `/homes` | `lcb.command.modules.home.list` |
 
 #### Warp Module

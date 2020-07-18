@@ -1,4 +1,4 @@
 Welcome to the livecraft-bungee-essentials wiki!
 
 #### Contents:
-* Commands
+* [Commands](https://github.com/Livecraft-Server/livecraft-bungee-essentials/wiki/Commands)
